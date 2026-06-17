@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Fruit Ninja – HTML5 Arcade Game">
+  <meta name="viewport" content="width=device-width, height=device-height, user-scalable=no, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="images/index.css">
+  <title>Fruit Ninja</title>
+</head>
+<body>
+
+  <!-- Floating ember particles (decorative) -->
+  <div class="bg-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Radial vignette overlay -->
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Game branding header -->
+  <div id="game-header">
+    <div class="header-line header-line--left"></div>
+    <h1 class="game-title" aria-label="Fruit Ninja">
+      <span class="t-fruit">FRUIT</span>
+      <span class="t-ninja">NINJA</span>
+    </h1>
+    <div class="header-line header-line--right"></div>
+  </div>
+
+  <!-- Decorative stage frame (same dimensions as game canvas) -->
+  <div id="game-stage" aria-hidden="true">
+    <div class="corner corner--tl"></div>
+    <div class="corner corner--tr"></div>
+    <div class="corner corner--bl"></div>
+    <div class="corner corner--br"></div>
+  </div>
+
+  <!-- ─── Original game elements – IDs must not change ─── -->
+  <div id="extra"></div>
+  <canvas id="view" width="640" height="480"></canvas>
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <!-- Scanline visual effect (pointer-events: none) -->
+  <div id="scanlines" aria-hidden="true"></div>
+
+  <!-- Game footer -->
+  <div id="game-footer">
+    <span class="footer-tip">Slice fruits &middot; Avoid bombs &middot; Beat your score</span>
+    <span id="browser"></span>
+  </div>
+
+  <script src="scripts/all.js"></script>
+</body>
+</html>
